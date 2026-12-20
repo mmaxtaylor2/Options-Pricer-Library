@@ -1,8 +1,6 @@
 # Options Pricer Library
 
-**Skills:** Python (NumPy, SciPy, pytest) · Black-Scholes · binomial trees · Monte Carlo simulation · model validation
-
-**Keywords:** Derivatives pricing · Black-Scholes · Monte Carlo simulation · Model validation · Quantitative analysis
+**Skills:** Python (NumPy, SciPy, pytest) · Black-Scholes · binomial trees · Monte Carlo simulation · model validation · derivatives pricing · quantitative analysis
 
 I built three option pricing methods side by side so I could check them against each other: the Black-Scholes formula, a Cox-Ross-Rubinstein binomial tree, and Monte Carlo simulation.
 
